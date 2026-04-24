@@ -7,6 +7,7 @@ A curated list of awesome resources about reward construction for AI agents. Thi
 ## Table of Contents
 
 - [Introduction](#introduction)
+- [Practical Guides](#practical-guides)
 - [Synthesizing Verifiable Task](#verifiable-task-construction)
 - [Real-World Task Reward Construction](#real-world-task-reward-construction)
 - [Unsupervised Reward Construction](#unsupervised-reward-construction)
@@ -37,6 +38,10 @@ Reward construction is the process of designing and collecting reward signals th
 
 In conclusion, reward construction provides **interactive environments** and **learning signals**. It becomes crucial for AI agent to **get experience for new project**. 
 We divided Reward Construction research into 5 categories, including **Synthesizing Verifiable Task**, **Real-World Task Reward Construction**, **Unsupervised Reward Construction**, **Reward Model** and **Evaluation and Benchmarks**.
+
+## Practical Guides
+
+- [Reinforcement Learning from Verifiable Rewards](https://rlvrbook.com/) - Reference book on verifier design, outcome and process rewards, reward hacking, search/test-time verification, and agentic RLVR.
 
 ## Synthesizing Verifiable Task
 
