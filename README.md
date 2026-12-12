@@ -253,6 +253,8 @@ Providing benchmarks or gyms to evaluate the model proformance. We divided Evalu
 
 - (*Arxiv'25*) [2504] [![Stargazers](https://img.shields.io/github/stars/openai/simple-evals?style=social)](https://github.com/openai/simple-evals) [BrowseComp: A Simple Yet Challenging Benchmark for Browsing Agents (OpenAI)](https://arxiv.org/abs/2504.12516) - The paper introduces BrowseComp, a benchmark designed to evaluate the persistence and creativity of browsing agents in navigating the web to find hard-to-find information, without focusing on reward construction.
 
+- (*Arxiv'26*) [2610] [![Stargazers](https://img.shields.io/github/stars/OpenBMB/EC2-Bench?style=social)](https://github.com/OpenBMB/EC2-Bench) [Empowering Edge Agents: A Systematic Analysis of Edge-Cloud Collaboration in LLM Agent Execution (Northeastern University, Tsinghua University, China Mobile Online Services Co., Ltd.)](https://arxiv.org/abs/2610.17816) - Introduces EC²-Bench (EC2-Bench), a benchmark and systematic analysis of edge-cloud collaboration for long-horizon LLM agents with 128 executable digital-workspace tasks (100 with privacy annotations), jointly measuring task performance, cloud cost, and privacy exposure across query routing, per-step routing, edge-controlled delegation, and edge-controlled advisory.
+
 
 ## Limitation and Future Work
 
